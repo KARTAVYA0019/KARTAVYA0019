@@ -1,0 +1,14 @@
+VERTEX / SUMI-E MINIMALISM — PROFILE SETUP
+
+1. Open https://github.com/new and sign in as KARTAVYA0019.
+2. Create a PUBLIC repository named exactly KARTAVYA0019, unless it already exists. Only this profile repository needs to be public.
+3. Extract the ZIP on your computer. In the profile repository, choose Add file > Upload files. Upload README.md and the assets folder together, preserving the folder structure. If a README already exists, edit it and replace its contents with the supplied README.md, then upload the assets folder.
+4. Commit the changes. Visit https://github.com/KARTAVYA0019 and check the result, including the mobile layout.
+
+PRIVACY CHECK
+Do not upload any of your four projects, .env files, credentials, private URLs, internal source code, database exports or project screenshots. The public README only describes projects at a high level. Leave the actual project repository visibility private. If you want to display anonymized private contribution counts, review GitHub's profile contribution settings first; this is optional.
+
+REVIEW BEFORE PUBLISHING
+The education, username and four project selections came from this conversation. Review the technologies, individual project features, internship and LinkedIn URL for accuracy; these could not all be independently verified. Remove or revise any skill you have not used or studied. No email address or portfolio link has been guessed. Project URLs have intentionally been omitted. Third-party stats cards may be unavailable/rate-limited; delete the two image tags if necessary. The native GitHub contribution graph will still work.
+
+Only upload README.md and assets/. This instruction file is for your personal reference.
